@@ -1,0 +1,8 @@
+{
+  "filename": "mguatlas5k.db_3.2.3.tar.gz",
+  "maintainer": "Bioconductor Package Maintainer <maintainer@bioconductor.org>",
+  "package": "mguatlas5k.db",
+  "source_ver": "src/contrib/mguatlas5k.db_3.2.3.tar.gz",
+  "url": "https://bioconductor.org/packages/devel/data/annotation/src/contrib/mguatlas5k.db_3.2.3.tar.gz",
+  "version": "3.2.3"
+}
